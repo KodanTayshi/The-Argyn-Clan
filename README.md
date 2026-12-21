@@ -4,7 +4,7 @@ A single-page interactive reference website about the **Argyn** tribal confedera
 
 ## About the Project
 
-The site brings together historical research, traditional genealogical records (*shezhire*), and population genetics data in a clean, responsive layout with automatic **light and dark theme** support (slate-blue and bronze palette).
+The site brings together historical research, traditional genealogical records (*shezhire*), and population genetics data.
 
 ### What's Inside
 
